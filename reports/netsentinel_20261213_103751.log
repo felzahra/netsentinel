@@ -1,0 +1,22 @@
+2026-12-13 10:37:51,038 | WARNING  | Running without root. nmap OS detection / SYN scan may be limited. Try: sudo netsentinel.py -t 127.0.0.1 -p 1-100 -o test_report.html
+2026-12-13 10:37:51,039 | WARNING  | nmap binary NOT found on PATH. PATH env has these entries:
+2026-12-13 10:37:51,039 | WARNING  |   - /home/z/.venv/bin
+2026-12-13 10:37:51,039 | WARNING  |   - /home/z/.venv/bin
+2026-12-13 10:37:51,039 | WARNING  |   - /home/z/.npm-global/bin
+2026-12-13 10:37:51,039 | WARNING  |   - /home/z/.bun/bin
+2026-12-13 10:37:51,039 | WARNING  |   - /usr/local/sbin
+2026-12-13 10:37:51,039 | WARNING  |   - /usr/local/bin
+2026-12-13 10:37:51,039 | WARNING  |   - /usr/sbin
+2026-12-13 10:37:51,039 | WARNING  |   - /usr/bin
+2026-12-13 10:37:51,039 | WARNING  |   - /sbin
+2026-12-13 10:37:51,039 | WARNING  |   - /bin
+2026-12-13 10:37:51,039 | WARNING  |   - /usr/local/bun-node-fallback-bin
+2026-12-13 10:37:51,039 | WARNING  | Will try python-nmap anyway, and fall back to socket if it fails.
+2026-12-13 10:37:51,039 | WARNING  | python-nmap package not installed -> using built-in socket scanner
+2026-12-13 10:37:51,042 | INFO     | Scan started (backend: socket)
+2026-12-13 10:37:51,042 | INFO     | Host discovery on 127.0.0.1 ...
+2026-12-13 10:37:51,042 | INFO     |   Host 127.0.0.1 -> down
+2026-12-13 10:37:51,042 | INFO     | Socket scan on 127.0.0.1: 100 ports (1-100) using 200 threads ...
+2026-12-13 10:37:51,049 | INFO     |   127.0.0.1: 1 open / 99 closed or filtered
+2026-12-13 10:37:51,049 | INFO     | Scan complete: 1 hosts, 1 open ports, 0.01s
+2026-12-13 10:37:51,051 | INFO     | Report saved to reports/test_report.html

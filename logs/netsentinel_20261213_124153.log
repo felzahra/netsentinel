@@ -1,0 +1,32 @@
+2026-12-13 12:41:53,093 | WARNING  | nmap binary NOT found on PATH. PATH env has these entries:
+2026-12-13 12:41:53,093 | WARNING  |   - C:\Program Files (x86)\VMware\VMware Workstation\bin\
+2026-12-13 12:41:53,094 | WARNING  |   - C:\Program Files (x86)\Common Files\Intel\Shared Libraries\redist\intel64\compiler
+2026-12-13 12:41:53,096 | WARNING  |   - C:\Windows\system32
+2026-12-13 12:41:53,096 | WARNING  |   - C:\Windows
+2026-12-13 12:41:53,096 | WARNING  |   - C:\Windows\System32\Wbem
+2026-12-13 12:41:53,096 | WARNING  |   - C:\Windows\System32\WindowsPowerShell\v1.0\
+2026-12-13 12:41:53,096 | WARNING  |   - C:\Windows\System32\OpenSSH\
+2026-12-13 12:41:53,097 | WARNING  |   - C:\Program Files\PuTTY\
+2026-12-13 12:41:53,097 | WARNING  |   - D:\matlab\runtime\win64
+2026-12-13 12:41:53,097 | WARNING  |   - D:\matlab\bin
+2026-12-13 12:41:53,097 | WARNING  |   - D:\matlab\polyspace\bin
+2026-12-13 12:41:53,098 | WARNING  |   - C:\Program Files\Git\cmd
+2026-12-13 12:41:53,098 | WARNING  |   - C:\Program Files\Git LFS
+2026-12-13 12:41:53,098 | WARNING  |   - C:\Program Files\dotnet\
+2026-12-13 12:41:53,098 | WARNING  |   - C:\Program Files (x86)\Gpg4win\..\GnuPG\bin
+2026-12-13 12:41:53,098 | WARNING  |   - C:\Users\dpa\.local\bin
+2026-12-13 12:41:53,099 | WARNING  |   - C:\Users\dpa\AppData\Local\Microsoft\WindowsApps
+2026-12-13 12:41:53,099 | WARNING  |   - C:\Users\dpa\AppData\Local\Programs\Microsoft VS Code\bin
+2026-12-13 12:41:53,099 | WARNING  |   - C:\Users\dpa\AppData\Local\GitHubDesktop\bin
+2026-12-13 12:41:53,099 | WARNING  |   - C:\Users\dpa\AppData\Local\Python\bin
+2026-12-13 12:41:53,099 | WARNING  | Will try python-nmap anyway, and fall back to socket if it fails.
+2026-12-13 12:41:53,101 | WARNING  | nmap binary not reachable ('nmap program was not found in path. PATH is : C:\\Program Files (x86)\\VMware\\VMware Workstation\\bin\\;C:\\Program Files (x86)\\Common Files\\Intel\\Shared Libraries\\redist\\intel64\\compiler;C:\\Windows\\system32;C:\\Windows;C:\\Windows\\System32\\Wbem;C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\;C:\\Windows\\System32\\OpenSSH\\;C:\\Program Files\\PuTTY\\;D:\\matlab\\runtime\\win64;D:\\matlab\\bin;D:\\matlab\\polyspace\\bin;C:\\Program Files\\Git\\cmd;C:\\Program Files\\Git LFS;C:\\Program Files\\dotnet\\;C:\\Program Files (x86)\\Gpg4win\\..\\GnuPG\\bin;C:\\Users\\dpa\\.local\\bin;C:\\Users\\dpa\\AppData\\Local\\Microsoft\\WindowsApps;C:\\Users\\dpa\\AppData\\Local\\Programs\\Microsoft VS Code\\bin;C:\\Users\\dpa\\AppData\\Local\\GitHubDesktop\\bin;C:\\Users\\dpa\\AppData\\Local\\Python\\bin') -> using built-in socket scanner
+2026-12-13 12:41:53,102 | WARNING  | Install nmap from https://nmap.org/download for full OS detection, version scanning, and stealth scans.
+2026-12-13 12:41:53,102 | INFO     | Falling back to pure-Python TCP connect scan (no service version or OS detection available).
+2026-12-13 12:41:53,108 | INFO     | Scan started (backend: socket)
+2026-12-13 12:41:53,108 | INFO     | Host discovery on 127.0.0.1 ...
+2026-12-13 12:41:54,627 | INFO     |   Host 127.0.0.1 -> up
+2026-12-13 12:41:54,627 | INFO     | Socket scan on 127.0.0.1: 1000 ports (1-1000) using 200 threads ...
+2026-12-13 12:41:59,696 | INFO     |   127.0.0.1: 5 open / 995 closed or filtered
+2026-12-13 12:41:59,697 | INFO     | Scan complete: 1 hosts, 5 open ports, 6.59s
+2026-12-13 12:41:59,793 | INFO     | Report saved to reports\test_report.html

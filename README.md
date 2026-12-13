@@ -105,3 +105,36 @@ Project Link: https://github.com/YOUR_USERNAME/netsentinel
 
 This tool is for authorized security testing only.
 Only scan networks you own or have written permission to test.
+## ⚠️  Test Commands to Run
+
+# Test 1: Show help
+python netsentinel.py -h
+# Should show usage + examples
+
+# Test 2: Scan localhost
+python netsentinel.py -t 127.0.0.1
+# Should find open ports on your machine
+
+# Test 3: Scan with port range
+python netsentinel.py -t 127.0.0.1 -p 1-100
+# Should scan ports 1-100
+
+# Test 4: Generate report
+python netsentinel.py -t 127.0.0.1 -o test_report.html
+# Should create reports/test_report.html
+
+# Test 5: Scan your VAPT target
+python netsentinel.py -t 192.168.56.102
+# Should show Metasploitable ports!
+
+# Test 6: Check version
+python netsentinel.py -v
+# Should show: NetSentinel v1.0.0
+
+# Test 7: Error handling (invalid target)
+python netsentinel.py -t invalid.host.xyz
+# Should show error, NOT crash!
+
+# All tests pass? You're ready to submit!
+
+
